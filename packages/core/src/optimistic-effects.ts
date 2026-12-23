@@ -735,6 +735,7 @@ export const OptimisticEffects = {
 				return;
 			}
 		}
+
 		if (
 			entry.compiled.length === definitions.length &&
 			entry.compiled.every(
